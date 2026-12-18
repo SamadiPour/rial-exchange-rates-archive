@@ -1,0 +1,167 @@
+{
+  "usd": {
+    "name": "US Dollar",
+    "sell": 288200,
+    "buy": 288000
+  },
+  "eur": {
+    "name": "Euro",
+    "sell": 308300,
+    "buy": 308100
+  },
+  "gbp": {
+    "name": "British Pound",
+    "sell": 368250,
+    "buy": 368050
+  },
+  "chf": {
+    "name": "Swiss Franc",
+    "sell": 330700,
+    "buy": 330500
+  },
+  "cad": {
+    "name": "Canadian Dollar",
+    "sell": 199250,
+    "buy": 199150
+  },
+  "aud": {
+    "name": "Australian Dollar",
+    "sell": 184700,
+    "buy": 184600
+  },
+  "sek": {
+    "name": "Swedish Krona",
+    "sell": 27200,
+    "buy": 27100
+  },
+  "nok": {
+    "name": "Norwegian Krone",
+    "sell": 28600,
+    "buy": 28500
+  },
+  "rub": {
+    "name": "Russian Ruble",
+    "sell": 3460,
+    "buy": 3455
+  },
+  "thb": {
+    "name": "Thai Baht",
+    "sell": 8460,
+    "buy": 8455
+  },
+  "sgd": {
+    "name": "Singapore Dollar",
+    "sell": 221200,
+    "buy": 221100
+  },
+  "hkd": {
+    "name": "Hong Kong Dollar",
+    "sell": 36800,
+    "buy": 36700
+  },
+  "azn": {
+    "name": "Azerbaijani Manat",
+    "sell": 169400,
+    "buy": 169300
+  },
+  "amd": {
+    "name": "10 Armenian Dram",
+    "sell": 7985,
+    "buy": 7980
+  },
+  "dkk": {
+    "name": "Danish Krone",
+    "sell": 41250,
+    "buy": 41150
+  },
+  "aed": {
+    "name": "UAE Dirham",
+    "sell": 78500,
+    "buy": 78400
+  },
+  "jpy": {
+    "name": "10 Japanese Yen",
+    "sell": 17800,
+    "buy": 17700
+  },
+  "try": {
+    "name": "Turkish Lira",
+    "sell": 5615,
+    "buy": 5595
+  },
+  "cny": {
+    "name": "Chinese Yuan",
+    "sell": 42950,
+    "buy": 42850
+  },
+  "sar": {
+    "name": "Saudi Riyal",
+    "sell": 76700,
+    "buy": 76600
+  },
+  "inr": {
+    "name": "Indian Rupee",
+    "sell": 3125,
+    "buy": 3120
+  },
+  "myr": {
+    "name": "Malaysian Ringgit",
+    "sell": 68900,
+    "buy": 68800
+  },
+  "afn": {
+    "name": "Afghan Afghani",
+    "sell": 4300,
+    "buy": 4295
+  },
+  "kwd": {
+    "name": "Kuwaiti Dinar",
+    "sell": 931150,
+    "buy": 930750
+  },
+  "iqd": {
+    "name": "100 Iraqi Dinar",
+    "sell": 18950,
+    "buy": 18850
+  },
+  "bhd": {
+    "name": "Bahraini Dinar",
+    "sell": 762350,
+    "buy": 761850
+  },
+  "omr": {
+    "name": "Omani Rial",
+    "sell": 749550,
+    "buy": 749250
+  },
+  "qar": {
+    "name": "Qatari Rial",
+    "sell": 78850,
+    "buy": 78750
+  },
+  "azadi1": {
+    "name": "azadi",
+    "sell": 248000000,
+    "buy": 243000000
+  },
+  "emami1": {
+    "name": "emami",
+    "sell": 253500000,
+    "buy": 249000000
+  },
+  "azadi1_2": {
+    "name": "½ azadi",
+    "sell": 133000000,
+    "buy": 130000000
+  },
+  "azadi1_4": {
+    "name": "¼ azadi",
+    "sell": 72500000,
+    "buy": 70500000
+  },
+  "azadi1g": {
+    "name": "gerami",
+    "sell": 36000000,
+    "buy": 34000000
+  }
+}
